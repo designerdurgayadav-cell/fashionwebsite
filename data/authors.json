@@ -1,0 +1,66 @@
+[{
+        "id": "1",
+        "name": "Emma Richardson",
+        "bio": "Fashion enthusiast and style consultant with 8+ years experience. Specializes in sustainable fashion and timeless wardrobe building.",
+        "email": "emma@fashionblog.local",
+        "profile_image": "/images/authors/emma.webp",
+        "social_handles": {
+            "twitter": "@emmarichardson",
+            "instagram": "@emmarichardson_style",
+            "facebook": "emma.richardson.style",
+            "pinterest": "emmarichardson"
+        }
+    },
+    {
+        "id": "2",
+        "name": "Marcus Chen",
+        "bio": "Men's fashion editor and luxury brand aficionado. Covers designer collaborations, street style, and high-end tailoring.",
+        "email": "marcus@fashionblog.local",
+        "profile_image": "/images/authors/marcus.webp",
+        "social_handles": {
+            "twitter": "@marcuschenStyle",
+            "instagram": "@marcus.chen.fashion",
+            "facebook": "marcus.chen.style",
+            "pinterest": "marcuschen"
+        }
+    },
+    {
+        "id": "3",
+        "name": "Sophia Valentini",
+        "bio": "Italian fashion journalist covering luxury, accessories, and emerging designers. Regular contributor to major fashion publications.",
+        "email": "sophia@fashionblog.local",
+        "profile_image": "/images/authors/sophia.webp",
+        "social_handles": {
+            "twitter": "@SophiaValentini",
+            "instagram": "@sophia_valentini_fashion",
+            "facebook": "sophia.valentini.fashion",
+            "pinterest": "sophiavalentini"
+        }
+    },
+    {
+        "id": "4",
+        "name": "Aisha Patel",
+        "bio": "Fashion blogger focused on inclusive style, body positivity, and diverse representation in fashion.",
+        "email": "aisha@fashionblog.local",
+        "profile_image": "/images/authors/aisha.webp",
+        "social_handles": {
+            "twitter": "@AishaPatelFash",
+            "instagram": "@aishapatel.style",
+            "facebook": "aisha.patel.fashion",
+            "pinterest": "aishapatel"
+        }
+    },
+    {
+        "id": "5",
+        "name": "David Park",
+        "bio": "Streetwear and sneaker culture expert. Covers fashion week updates, emerging brands, and youth culture trends.",
+        "email": "david@fashionblog.local",
+        "profile_image": "/images/authors/david.webp",
+        "social_handles": {
+            "twitter": "@DavidParkStyle",
+            "instagram": "@davidpark.fashion",
+            "facebook": "david.park.fashion",
+            "pinterest": "davidpark"
+        }
+    }
+]

@@ -1,0 +1,41 @@
+[{
+        "id": "1",
+        "name": "Trends",
+        "slug": "trends",
+        "description": "Latest fashion trends, seasonal forecasts, and emerging styles from runways and street style.",
+        "color": "#ed9c14",
+        "icon": "sparkles"
+    },
+    {
+        "id": "2",
+        "name": "Styling Tips",
+        "slug": "styling-tips",
+        "description": "Practical fashion advice, outfit combinations, and styling techniques for different body types and occasions.",
+        "color": "#b89174",
+        "icon": "palette"
+    },
+    {
+        "id": "3",
+        "name": "Designer Profiles",
+        "slug": "designer-profiles",
+        "description": "In-depth interviews and profiles of innovative fashion designers and their creative processes.",
+        "color": "#e74c3c",
+        "icon": "briefcase"
+    },
+    {
+        "id": "4",
+        "name": "Lookbooks",
+        "slug": "lookbooks",
+        "description": "Visual collections of curated outfits, seasonal collections, and mood-inspired style guides.",
+        "color": "#3498db",
+        "icon": "images"
+    },
+    {
+        "id": "5",
+        "name": "Sustainability",
+        "slug": "sustainability",
+        "description": "Eco-friendly fashion, sustainable brands, ethical production, and conscious consumption.",
+        "color": "#27ae60",
+        "icon": "leaf"
+    }
+]
